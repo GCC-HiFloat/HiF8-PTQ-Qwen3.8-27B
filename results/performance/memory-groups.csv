@@ -1,0 +1,5 @@
+model,precision,tensor_parallel_size,batch_size,input_len,output_len,physical_devices,max_rank_generation_peak_allocated_mib,max_rank_generation_peak_reserved_mib,sampled_simultaneous_group_hbm_peak_mb
+qwen3.8-27b,bf16,2,4,128,32,"8,9",34618.5361328125,35000.0,77456
+qwen3.8-27b,bf16,2,4,1024,128,"8,9",34989.3388671875,35080.0,77617
+qwen3.8-27b,hif8,2,4,128,32,"8,9",22359.02978515625,23018.0,54251
+qwen3.8-27b,hif8,2,4,1024,128,"8,9",22728.82958984375,23018.0,54530

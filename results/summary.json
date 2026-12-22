@@ -1,0 +1,360 @@
+{
+  "id": "qwen3.8-27b",
+  "model": "Qwen3.8-27B",
+  "baseline": "发布 BF16",
+  "hardware": "Ascend 910C",
+  "batch_size": 4,
+  "thinking": false,
+  "passed": 8,
+  "tasks": [
+    {
+      "task": "arc_easy_local",
+      "dataset": "ARC-Easy",
+      "metric": "acc,none",
+      "samples": 2376,
+      "baseline_pct": 82.65993265993265,
+      "hif8_pct": 82.23905723905723,
+      "delta_pp": -0.4208754208754186,
+      "passed": true
+    },
+    {
+      "task": "arc_challenge_ten",
+      "dataset": "ARC-Challenge",
+      "metric": "acc,none",
+      "samples": 1172,
+      "baseline_pct": 56.91126279863481,
+      "hif8_pct": 56.8259385665529,
+      "delta_pp": -0.0853242320819092,
+      "passed": true
+    },
+    {
+      "task": "piqa_local",
+      "dataset": "PIQA",
+      "metric": "acc,none",
+      "samples": 1838,
+      "baseline_pct": 80.68552774755169,
+      "hif8_pct": 80.35908596300327,
+      "delta_pp": -0.32644178454842177,
+      "passed": true
+    },
+    {
+      "task": "winogrande_local",
+      "dataset": "WinoGrande",
+      "metric": "acc,none",
+      "samples": 1267,
+      "baseline_pct": 48.06629834254144,
+      "hif8_pct": 48.14522494080505,
+      "delta_pp": 0.07892659826361381,
+      "passed": true
+    },
+    {
+      "task": "boolq_local",
+      "dataset": "BoolQ",
+      "metric": "acc,none",
+      "samples": 3270,
+      "baseline_pct": 87.85932721712538,
+      "hif8_pct": 86.60550458715596,
+      "delta_pp": -1.2538226299694202,
+      "passed": false
+    },
+    {
+      "task": "hellaswag_local",
+      "dataset": "HellaSwag",
+      "metric": "acc,none",
+      "samples": 10042,
+      "baseline_pct": 63.40370444134634,
+      "hif8_pct": 63.433578968333,
+      "delta_pp": 0.029874526986660044,
+      "passed": true
+    },
+    {
+      "task": "sciq_ten",
+      "dataset": "SciQ",
+      "metric": "acc,none",
+      "samples": 1000,
+      "baseline_pct": 96.7,
+      "hif8_pct": 97.1,
+      "delta_pp": 0.3999999999999915,
+      "passed": true
+    },
+    {
+      "task": "gsm8k_ten",
+      "dataset": "GSM8K",
+      "metric": "exact_match,strict-match",
+      "samples": 1319,
+      "baseline_pct": 72.02426080363912,
+      "hif8_pct": 68.53677028051554,
+      "delta_pp": -3.487490523123583,
+      "passed": false
+    },
+    {
+      "task": "lambada_openai_ten",
+      "dataset": "LAMBADA",
+      "metric": "acc,none",
+      "samples": 5153,
+      "baseline_pct": 73.16126528235979,
+      "hif8_pct": 73.00601591306035,
+      "delta_pp": -0.15524936929944033,
+      "passed": true
+    },
+    {
+      "task": "mmlu_all_ten",
+      "dataset": "MMLU",
+      "metric": "acc,none",
+      "samples": 14042,
+      "baseline_pct": 49.69377581541091,
+      "hif8_pct": 49.80059820538385,
+      "delta_pp": 0.10682238997294036,
+      "passed": true
+    }
+  ],
+  "auxiliary": [],
+  "knowledge_reasoning": {
+    "baseline": {
+      "domain/chinese": {
+        "accuracy": 0.8290233492342456,
+        "correct": 13208,
+        "invalid": 1,
+        "questions": 15932
+      },
+      "domain/knowledge": {
+        "accuracy": 0.5847956804515891,
+        "correct": 9531,
+        "invalid": 0,
+        "questions": 16298
+      },
+      "domain/mathematics": {
+        "accuracy": 0.5858750703432751,
+        "correct": 10411,
+        "invalid": 2,
+        "questions": 17770
+      },
+      "language/en": {
+        "accuracy": 0.5436491228070175,
+        "correct": 15494,
+        "invalid": 2,
+        "questions": 28500
+      },
+      "language/zh": {
+        "accuracy": 0.8212093023255814,
+        "correct": 17656,
+        "invalid": 1,
+        "questions": 21500
+      },
+      "overall": {
+        "accuracy": 0.663,
+        "correct": 33150,
+        "invalid": 3,
+        "questions": 50000
+      },
+      "source/aqua_rat": {
+        "accuracy": 0.48222880414661234,
+        "correct": 5210,
+        "invalid": 0,
+        "questions": 10804
+      },
+      "source/ceval": {
+        "accuracy": 0.85,
+        "correct": 425,
+        "invalid": 0,
+        "questions": 500
+      },
+      "source/cmb": {
+        "accuracy": 0.8268181818181818,
+        "correct": 9095,
+        "invalid": 0,
+        "questions": 11000
+      },
+      "source/cmmlu": {
+        "accuracy": 0.8194,
+        "correct": 4097,
+        "invalid": 1,
+        "questions": 5000
+      },
+      "source/gpqa_diamond": {
+        "accuracy": 0.46938775510204084,
+        "correct": 92,
+        "invalid": 0,
+        "questions": 196
+      },
+      "source/logiqa2_zh": {
+        "accuracy": 0.8078,
+        "correct": 4039,
+        "invalid": 0,
+        "questions": 5000
+      },
+      "source/mmlu": {
+        "accuracy": 0.833,
+        "correct": 4165,
+        "invalid": 1,
+        "questions": 5000
+      },
+      "source/mmlu_pro": {
+        "accuracy": 0.64,
+        "correct": 1600,
+        "invalid": 0,
+        "questions": 2500
+      },
+      "source/supergpqa": {
+        "accuracy": 0.4427,
+        "correct": 4427,
+        "invalid": 1,
+        "questions": 10000
+      },
+      "split/dev": {
+        "accuracy": 0.8075689544579859,
+        "correct": 1259,
+        "invalid": 0,
+        "questions": 1559
+      },
+      "split/test": {
+        "accuracy": 0.6945637683306177,
+        "correct": 23445,
+        "invalid": 3,
+        "questions": 33755
+      },
+      "split/train": {
+        "accuracy": 0.5644515612489992,
+        "correct": 7755,
+        "invalid": 0,
+        "questions": 13739
+      },
+      "split/val": {
+        "accuracy": 0.7938144329896907,
+        "correct": 154,
+        "invalid": 0,
+        "questions": 194
+      },
+      "split/validation": {
+        "accuracy": 0.7131474103585658,
+        "correct": 537,
+        "invalid": 0,
+        "questions": 753
+      }
+    },
+    "hif8": {
+      "domain/chinese": {
+        "accuracy": 0.8248807431584233,
+        "correct": 13142,
+        "invalid": 0,
+        "questions": 15932
+      },
+      "domain/knowledge": {
+        "accuracy": 0.5883543993127991,
+        "correct": 9589,
+        "invalid": 0,
+        "questions": 16298
+      },
+      "domain/mathematics": {
+        "accuracy": 0.5816544738323016,
+        "correct": 10336,
+        "invalid": 3,
+        "questions": 17770
+      },
+      "language/en": {
+        "accuracy": 0.5432631578947369,
+        "correct": 15483,
+        "invalid": 3,
+        "questions": 28500
+      },
+      "language/zh": {
+        "accuracy": 0.8178604651162791,
+        "correct": 17584,
+        "invalid": 0,
+        "questions": 21500
+      },
+      "overall": {
+        "accuracy": 0.66134,
+        "correct": 33067,
+        "invalid": 3,
+        "questions": 50000
+      },
+      "source/aqua_rat": {
+        "accuracy": 0.47593483894853755,
+        "correct": 5142,
+        "invalid": 0,
+        "questions": 10804
+      },
+      "source/ceval": {
+        "accuracy": 0.852,
+        "correct": 426,
+        "invalid": 0,
+        "questions": 500
+      },
+      "source/cmb": {
+        "accuracy": 0.8224545454545454,
+        "correct": 9047,
+        "invalid": 0,
+        "questions": 11000
+      },
+      "source/cmmlu": {
+        "accuracy": 0.8152,
+        "correct": 4076,
+        "invalid": 0,
+        "questions": 5000
+      },
+      "source/gpqa_diamond": {
+        "accuracy": 0.45918367346938777,
+        "correct": 90,
+        "invalid": 0,
+        "questions": 196
+      },
+      "source/logiqa2_zh": {
+        "accuracy": 0.807,
+        "correct": 4035,
+        "invalid": 0,
+        "questions": 5000
+      },
+      "source/mmlu": {
+        "accuracy": 0.8364,
+        "correct": 4182,
+        "invalid": 1,
+        "questions": 5000
+      },
+      "source/mmlu_pro": {
+        "accuracy": 0.644,
+        "correct": 1610,
+        "invalid": 0,
+        "questions": 2500
+      },
+      "source/supergpqa": {
+        "accuracy": 0.4459,
+        "correct": 4459,
+        "invalid": 2,
+        "questions": 10000
+      },
+      "split/dev": {
+        "accuracy": 0.8017960230917255,
+        "correct": 1250,
+        "invalid": 0,
+        "questions": 1559
+      },
+      "split/test": {
+        "accuracy": 0.6945341430899126,
+        "correct": 23444,
+        "invalid": 3,
+        "questions": 33755
+      },
+      "split/train": {
+        "accuracy": 0.558992648664386,
+        "correct": 7680,
+        "invalid": 0,
+        "questions": 13739
+      },
+      "split/val": {
+        "accuracy": 0.788659793814433,
+        "correct": 153,
+        "invalid": 0,
+        "questions": 194
+      },
+      "split/validation": {
+        "accuracy": 0.7171314741035857,
+        "correct": 540,
+        "invalid": 0,
+        "questions": 753
+      }
+    }
+  },
+  "delta_50k_pp": -0.166,
+  "measurement_note": ""
+}

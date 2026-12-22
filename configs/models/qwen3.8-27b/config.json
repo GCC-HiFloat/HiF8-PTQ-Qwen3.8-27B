@@ -1,0 +1,18 @@
+{
+  "batch_size": 4,
+  "bf16_provenance": "Published BF16 weights",
+  "codec_profile": null,
+  "family": "qwen",
+  "id": "qwen3.8-27b",
+  "kv_cache_memory_bytes": 8589934592,
+  "max_model_len": 16384,
+  "max_num_batched_tokens": 8192,
+  "name": "Qwen3.8-27B",
+  "tensor_parallel_size": 2,
+  "thinking": false,
+  "models": {
+    "bf16": "models/qwen3.8-27b/bf16",
+    "hif8": "models/qwen3.8-27b/hif8"
+  },
+  "environment_entry": "scripts/env_formal.sh qwen <precision>"
+}

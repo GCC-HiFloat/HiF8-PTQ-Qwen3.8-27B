@@ -1,0 +1,18 @@
+{
+  "default_batch_size": 4,
+  "evaluation_order": [
+    "qwen3.8-27b"
+  ],
+  "final_evaluation_index": "results/summary.json",
+  "models": [
+    {
+      "bf16_provenance": "Published BF16 weights",
+      "family": "qwen",
+      "id": "qwen3.8-27b",
+      "name": "Qwen3.8-27B",
+      "tensor_parallel_size": 2
+    }
+  ],
+  "thinking": false,
+  "standalone_models": []
+}

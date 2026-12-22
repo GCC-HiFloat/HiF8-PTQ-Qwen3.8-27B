@@ -1,0 +1,13 @@
+model,precision,tensor_parallel_size,physical_devices,batch_size,input_len,output_len,tool,sampled_simultaneous_group_hbm_peak_mb,max_rank_sampled_hbm_peak_mb,scope
+qwen3.8-27b,bf16,2,"8,9",4,128,32,throughput,77456,38849,Entire CLI lifetime including model loading and warmup
+qwen3.8-27b,bf16,2,"8,9",4,128,32,latency,77457,38848,Entire CLI lifetime including model loading and warmup
+qwen3.8-27b,bf16,2,"8,9",4,128,32,serve,77452,38844,Client CLI lifetime including warmup; server already loaded
+qwen3.8-27b,bf16,2,"8,9",4,1024,128,throughput,77603,38920,Entire CLI lifetime including model loading and warmup
+qwen3.8-27b,bf16,2,"8,9",4,1024,128,latency,77603,38920,Entire CLI lifetime including model loading and warmup
+qwen3.8-27b,bf16,2,"8,9",4,1024,128,serve,77612,38924,Client CLI lifetime including warmup; server already loaded
+qwen3.8-27b,hif8,2,"8,9",4,128,32,throughput,54708,27457,Entire CLI lifetime including model loading and warmup
+qwen3.8-27b,hif8,2,"8,9",4,128,32,latency,54648,27429,Entire CLI lifetime including model loading and warmup
+qwen3.8-27b,hif8,2,"8,9",4,128,32,serve,54090,27181,Client CLI lifetime including warmup; server already loaded
+qwen3.8-27b,hif8,2,"8,9",4,1024,128,throughput,54489,27370,Entire CLI lifetime including model loading and warmup
+qwen3.8-27b,hif8,2,"8,9",4,1024,128,latency,54830,27709,Entire CLI lifetime including model loading and warmup
+qwen3.8-27b,hif8,2,"8,9",4,1024,128,serve,54410,27301,Client CLI lifetime including warmup; server already loaded

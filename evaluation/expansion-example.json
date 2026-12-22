@@ -1,0 +1,7 @@
+{
+  "cmmlu_chinese": 1200,
+  "cmmlu_math": 500,
+  "gpqa_diamond": 196,
+  "mmlu_knowledge": 1004,
+  "mmlu_math": 600
+}
